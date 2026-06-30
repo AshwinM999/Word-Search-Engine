@@ -1,59 +1,147 @@
-# WordMatchEngine
+# Word Match Engine
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.0.4.
+## Overview
 
-## Development server
+Word Match Engine is an Angular application that compares every character typed by the user against a predefined set of words in real time.
 
-To start a local development server, run:
+The application updates the score instantly, highlights matched and unmatched characters, and displays the overall match percentage.
+
+---
+
+## Features
+
+- Display predefined programming-related words
+- Free text input
+- Real-time character matching
+- Case-insensitive comparison
+- Live score counter
+- Match percentage
+- Character highlighting
+- Progress bar
+- Score animation
+- Responsive UI
+- Handles empty input
+- Handles repeated characters
+- Handles very long strings
+- Handles special characters
+
+---
+
+## Matching Rules
+
+- Character comparison is case-insensitive.
+- Every typed character is checked independently.
+- Repeated characters are counted.
+- Spaces are ignored when calculating the percentage.
+- Spaces are displayed as ␠ for visual feedback.
+- Special characters are treated as unmatched characters.
+
+---
+
+## Technologies Used
+
+- Angular 22
+- TypeScript
+- HTML5
+- CSS3
+
+---
+
+## Project Structure
+
+```
+src
+│
+├── app
+│   ├── app.ts
+│   ├── app.html
+│   └── app.css
+│
+├── main.ts
+└── styles.css
+```
+
+---
+
+## Installation
+
+Clone the project
+
+```bash
+git clone <repository-url>
+```
+
+Move into the project
+
+```bash
+cd word-match-engine
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Run the project
 
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Open
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
+```
+http://localhost:4200
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+---
 
-```bash
-ng generate --help
+## Example
+
+### Word Set
+
+```
+Angular
+React
+Java
+Node
+Express
+MongoDB
+JavaScript
+TypeScript
 ```
 
-## Building
+### Input
 
-To build the project run:
-
-```bash
-ng build
+```
+Angular123
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+### Result
 
-## Running unit tests
+```
+Matched Characters : 7
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
+Percentage : 70%
 ```
 
-## Running end-to-end tests
+---
 
-For end-to-end (e2e) testing, run:
+## Edge Cases
 
-```bash
-ng e2e
-```
+✔ Empty input
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+✔ Only spaces
 
-## Additional Resources
+✔ Repeated characters
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+✔ Special characters
+
+✔ Very long strings
+
+---
+
+## Author
+
+Ashwin M
